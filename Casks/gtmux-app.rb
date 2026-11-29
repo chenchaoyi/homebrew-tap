@@ -1,7 +1,7 @@
 # Published by gtmux's release workflow. DO NOT EDIT.
 cask "gtmux-app" do
-  version "1.0.209"
-  sha256 "e83d33450534f68a83380bce7c1db615e05cbf10bc42035cb5febe2aa3a092dc"
+  version "1.0.210"
+  sha256 "836fbd4313a61fdbfb83651fe07930a558717e739d14f0cb500d2727a940668a"
 
   url "https://github.com/chenchaoyi/gtmux/releases/download/v#{version}/Gtmux-#{version}-macos.zip"
   name "Gtmux"
