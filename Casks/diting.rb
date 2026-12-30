@@ -5,9 +5,9 @@
 cask "diting" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.0.0"
-  sha256 arm:   "69035f637e6c90408505bf759ec410b926855241201e260a82931f1d9e7174f7",
-         intel: "cf276676d8a43e6c9dedcc91e7339d1be0cc6c81cc36a6da8cb96dbe6f22cc1d"
+  version "3.1.0"
+  sha256 arm:   "e3412cc0f89e634b4a188506ebe627e8c8956a343e49094388d714bc1d9b053e",
+         intel: "9d280ca6a63e22abe55b3298955eb8c5d2cbe817c0eaf50400ddabc50c439a73"
 
   url "https://github.com/chenchaoyi/diting/releases/download/v#{version}/diting-#{version}-darwin-#{arch}.tar.gz"
   name "diting"
