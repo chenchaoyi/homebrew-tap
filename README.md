@@ -8,14 +8,16 @@ Tap once, then install any tool by name:
 
 ```shell
 brew tap chenchaoyi/tap
-brew install hammer        # HTTP load generator
-brew install gtmux         # tmux/Ghostty session overview
+brew install hammer               # HTTP load generator
+brew install gtmux                # tmux/Ghostty session overview
+brew install --cask diting        # Wi-Fi, BLE, LAN & RF listening post + menu-bar app
 ```
 
 Or install directly without tapping first:
 
 ```shell
 brew install chenchaoyi/tap/hammer
+brew install --cask chenchaoyi/tap/diting
 ```
 
 ## Available formulae
@@ -25,17 +27,19 @@ brew install chenchaoyi/tap/hammer
 | [hammer](https://github.com/chenchaoyi/hammer) | `brew install chenchaoyi/tap/hammer` | Lightweight, agent-friendly HTTP(S) load generator |
 | [gtmux](https://github.com/chenchaoyi/gtmux) | `brew install chenchaoyi/tap/gtmux` | tmux session overview for Ghostty on macOS |
 
-## Casks (GUI apps)
+## Casks (GUI apps & bundles)
 
 | App | Install | Description |
 |-----|---------|-------------|
-| [gtmux](https://github.com/chenchaoyi/gtmux) | `brew install --cask chenchaoyi/tap/gtmux` | Gtmux.app menu-bar companion |
+| [gtmux-app](https://github.com/chenchaoyi/gtmux) | `brew install --cask chenchaoyi/tap/gtmux-app` | Gtmux.app menu-bar companion |
+| [diting](https://github.com/chenchaoyi/diting) | `brew install --cask chenchaoyi/tap/diting` | `diting` CLI/TUI + `diting.app` macOS menu-bar sentinel |
 
 ## Updating
 
 ```shell
 brew update
 brew upgrade hammer gtmux
+brew upgrade --cask diting
 ```
 
 ## How this tap is maintained
