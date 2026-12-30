@@ -18,7 +18,7 @@ cask "diting" do
     skip "Auto-generated on release."
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "diting-#{version}/share/diting.app"
   binary "diting-#{version}/libexec/diting/diting", target: "diting"
