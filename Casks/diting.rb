@@ -5,9 +5,9 @@
 cask "diting" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.2.1"
-  sha256 arm:   "8921da97f6e8afbe66fd7bc5f1e6c17e45c6b440a0e35e135333ef6c58489a2c",
-         intel: "7564531d0abf6bfc160ce9bb7a210a8bd1316147542db60097c6488ca6039902"
+  version "3.2.2"
+  sha256 arm:   "59f882d1235ebcca98128bf86970f52960df95b7eab99183b2ae5cae61cce201",
+         intel: "abfa3e6b20a9f14e643068b517908034fc9137ea3a25d1f388454d0d14aacced"
 
   url "https://github.com/chenchaoyi/diting/releases/download/v#{version}/diting-#{version}-darwin-#{arch}.tar.gz"
   name "diting"
@@ -28,7 +28,10 @@ cask "diting" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/diting.app"]
   end
 
-  uninstall launchctl: "dev.ccy.diting.daemon",
+  uninstall launchctl: [
+              "dev.ccy.diting.daemon",
+              "dev.ccy.diting.menubar",
+            ],
             quit:      "dev.ccy.diting.desktop"
 
   zap trash: [
@@ -36,6 +39,7 @@ cask "diting" do
     "~/.diting",
     "~/Library/Application Support/diting",
     "~/Library/LaunchAgents/dev.ccy.diting.daemon.plist",
+    "~/Library/LaunchAgents/dev.ccy.diting.menubar.plist",
     "~/Library/Preferences/dev.ccy.diting.desktop.plist",
   ]
 end
